@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{%block content %}
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'information_app/showinfo.css' %}">
+    <div>
+        {% for melumat in info %}
+            <h3>Name: {{melumat.name |safe}}</h3>
+            <textarea readonly>Information about {{melumat.name}}: {{melumat.yourinfo}}</textarea>
+    {% endfor %}
+    </div>
+{%endblock%}

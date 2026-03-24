@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFORMATION</title>
+
+    <link rel="stylesheet" href="{% static 'information_app/basestyle.css' %}">
+
+</head>
+<body>
+
+    <nav>
+        <a href="{% url 'info_app:add_info'%}">ADD INFORMATION</a>
+        <a href="{% url 'info_app:show_info'%}">SHOW INFORMATION</a>
+    </nav>
+
+
+    {%block content %}
+
+    {%endblock%}
+</body>
+</html>

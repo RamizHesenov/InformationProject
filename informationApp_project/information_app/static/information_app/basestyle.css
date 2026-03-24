@@ -1,0 +1,68 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;        
+    margin: 5px;
+    background-color: #5b5656;
+}
+
+div {
+    border: 1px solid rgba(40, 24, 24, 0.15);
+    border-radius: 25px;
+    background-color: #3a3a3a;
+    width: 350px;
+    padding: 5px;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    flex-direction: column; 
+    gap: 25px;
+}
+
+.ad{
+    width: 290px;
+    height: 40px;
+    border-radius: 15px;
+}
+
+.melumat{
+    width: 290px;
+    height: 40px;
+    border-radius: 15px;
+}
+
+
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+h2{
+    color: #dddbdb;
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2a2a2a;
+    padding: 12px 24px;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration:seashell;
+    font-size: 14px;
+}

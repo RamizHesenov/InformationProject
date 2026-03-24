@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+
+{%block content %}
+    <div>
+        <form action="" method="POST" >
+            {% csrf_token %}
+            <h2>INFORMATION</h2>
+            <input type="text" class="ad" name='name' placeholder='enter your name'>
+            <input type="text" class="melumat" name='info' placeholder='enter your information'>
+            <button type="submit">
+                add your info
+            </button>
+        </form>
+    </div>
+    {%endblock%}
